@@ -1,0 +1,13 @@
+{
+  "project_license": "GPL-2.0",
+  "dependencies": [
+    {
+      "name": "cryptography-helper",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "cli-parser",
+      "license": "GPL-2.0"
+    }
+  ]
+}
